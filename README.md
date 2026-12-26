@@ -42,12 +42,6 @@ Based on the programmed conditions, the system provides visual feedback through 
 
 The project was initially developed using Wokwi.
 
-The repository includes:
-
-- `sketch.ino` – Source code
-- `diagram.json` – Circuit diagram and component connections
-- `libraries.txt` – Required libraries, if applicable
-
 **Wokwi Simulation:** (https://wokwi.com/projects/463990200178491393)
 
 
